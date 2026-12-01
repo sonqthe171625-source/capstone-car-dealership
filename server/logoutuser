@@ -1,0 +1,13 @@
+$ curl -s -i -X GET http://localhost:8000/djangoapp/logout
+HTTP/1.1 200 OK
+Date: Tue, 01 Dec 2026 11:50:20 GMT
+Server: WSGIServer/0.2 CPython/3.14.2
+Content-Type: application/json
+X-Frame-Options: DENY
+Content-Length: 16
+Vary: Cookie
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{"userName": ""}
