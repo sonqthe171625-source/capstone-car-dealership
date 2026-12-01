@@ -1,0 +1,12 @@
+$ curl -s -i -X GET http://localhost:8000/djangoapp/reviews/dealer/1
+HTTP/1.1 200 OK
+Date: Tue, 01 Dec 2026 11:57:08 GMT
+Server: WSGIServer/0.2 CPython/3.14.2
+Content-Type: application/json
+X-Frame-Options: DENY
+Content-Length: 272
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{"status": 200, "dealer_id": 1, "reviews": [{"id": 1, "name": "Test Reviewer", "dealership": 1, "review": "Great dealership and smooth car buying experience.", "purchase": true, "purchase_date": "2025-11-15", "car_make": "Toyota", "car_model": "Camry", "car_year": 2024}]}

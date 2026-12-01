@@ -25,3 +25,20 @@ def login_user(request):
 def logout_request(request):
     logout(request)
     return JsonResponse({"userName": ""})
+
+
+def get_dealer_reviews(request, dealer_id):
+    sample_reviews = [
+        {
+            "id": 1,
+            "name": "Test Reviewer",
+            "dealership": dealer_id,
+            "review": "Great dealership and smooth car buying experience.",
+            "purchase": True,
+            "purchase_date": "2025-11-15",
+            "car_make": "Toyota",
+            "car_model": "Camry",
+            "car_year": 2024,
+        }
+    ]
+    return JsonResponse({"status": 200, "dealer_id": dealer_id, "reviews": sample_reviews})
